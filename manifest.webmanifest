@@ -1,0 +1,22 @@
+{
+ "name": "RohrFrei Darmstadt",
+ "short_name": "RohrFrei",
+ "start_url": "./index.html",
+ "display": "standalone",
+ "background_color": "#142E48",
+ "theme_color": "#142E48",
+ "icons": [
+  {
+   "src": "drop-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "drop-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
